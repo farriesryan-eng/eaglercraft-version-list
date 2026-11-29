@@ -7,12 +7,12 @@
   </style>
 </head>
 <body>
-  <iframe id="game" src="mobilecontrols.js"></iframe>
+  <iframe id="game" src="Eaglercraft-1.12.2.html"></iframe>
   <script>
     const frame = document.getElementById('game');
     frame.onload = () => {
       const s = frame.contentDocument.createElement('script');
-      s.src = 'mobile.js';
+      s.src = 'mobilecontrols.js';
       frame.contentDocument.body.appendChild(s);
     };
   </script>
